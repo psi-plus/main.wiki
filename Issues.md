@@ -2,7 +2,7 @@
 
 
 # ВАЖНО!!!
-# ПЕРЕД ТЕМ, КАК СОЗДАТЬ НОВУЮ ЗАДАЧУ В БАГТРЕКЕРЕ ПРОЕКТА, НАСТОЯТЕЛЬНО РЕКОМЕНДУЕТСЯ ПРЕДВАРИТЕЛЬНО ОБСУДИТЬ ЕЁ В КОНФЕРЕНЦИИ (psi-dev@conference.jabber.ru?join) и/или на [ФОРУМЕ Psi+](http://forum.psi-plus.com/).
+# ПЕРЕД ТЕМ, КАК СОЗДАТЬ НОВУЮ ЗАДАЧУ В БАГТРЕКЕРЕ ПРОЕКТА, НАСТОЯТЕЛЬНО РЕКОМЕНДУЕТСЯ ПРЕДВАРИТЕЛЬНО ОБСУДИТЬ ЕЁ В КОНФЕРЕНЦИИ [psi-dev@conference.jabber.ru](psi-dev@conference.jabber.ru?join) и/или на [ФОРУМЕ Psi+](http://forum.psi-plus.com/).
 
 ## Предисловие
 * [Как правильно задавать вопросы?](http://maddog.sitengine.ru/smart-question-ru.html)
