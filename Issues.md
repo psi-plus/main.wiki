@@ -29,13 +29,13 @@
 
 
 ### А не занесена ли уже данная ошибка в багтрекер?
-Ошибка могла быть уже найдена другими людьми и занесена в [багтрекер](https://github.com/psi-plus/main/issues). Можно попробовать воспользоваться *[поиском](https://github.com/psi-plus/main/issues?q=)**. Возможно, что имеющееся описание ошибки оказалось неполным — тогда есть смысл поделиться своими соображениями. Добавьте Ваши комментарии к описанию ошибки.
+Ошибка могла быть уже найдена другими людьми и занесена в [багтрекер](https://github.com/psi-plus/main/issues). Можно попробовать воспользоваться **[поиском](https://github.com/psi-plus/main/issues?q=)**. Возможно, что имеющееся описание ошибки оказалось неполным — тогда есть смысл поделиться своими соображениями. Добавьте Ваши комментарии к описанию ошибки.
 
 
 ### Добавьте отчёт в багтрекер
 * Не забудьте озаглавить отчёт. Заголовок должен быть коротким, но осмысленным.
 * Заполняйте все поля отчёта.
-* Указывайте название и версию операционной системы, в которой возникла данная ошибка. В случае Psi+ ещё необходимо указывать версию Qt и наличие/отсутствие `WebKit`-функционала. Для Linux необходимо указывать DE (KDE, Gnome) и тему рабочего стола.
+* Указывайте название и версию операционной системы, в которой возникла данная ошибка. В случае Psi+ ещё необходимо указывать версию Qt и наличие/отсутствие WebKit-функционала. Для Linux необходимо указывать DE (KDE, Gnome) и тему рабочего стола.
 
 Мы **ОЧЕНЬ** ценим бета-тестеров, оформляющих отчёты об ошибках **ПРАВИЛЬНО**! Такие тестеры экономят и своё время, и время разработчиков, а также улучшают качество программы. Большое им спасибо!
 
@@ -43,7 +43,7 @@
 ----
 
 # IMPORTANT!!!
-# Before you create a new task in the bug tracker we strongly recommend you to *first discuss* it in **psi-dev@conference.jabber.ru** and/or in [Psi+ Forum](http://forum.psi-plus.com/).
+# Before you create a new task in the bug tracker we strongly recommend you to **first discuss** it in **psi-dev@conference.jabber.ru** and/or in [Psi+ Forum](http://forum.psi-plus.com/).
 
 ## Preface
 * [How to ask questions the smart way?](http://www.catb.org/~esr/faqs/smart-questions.html)
@@ -60,7 +60,7 @@ All well-formed reports contain the answers to 3 questions:
 * What happenend instead?
 
 **WARNING!**
-This is the most important part of your bug report. If the developers can not reproduce the problem in your report, it is likely that the report will simply gather dust in the bug tracker or even be rejected with the verdict *Isn't reproducible*.
+This is the most important part of your bug report. If the developers can not reproduce the problem in your report, it is likely that the report will simply gather dust in the bug tracker or even be rejected with the verdict **Isn't reproducible**.
 
 In some cases you may have difficulty to give a precise description of all the actions that lead to the error, because you may not remember these steps or the error does not consistently happen with the given action sequences.
 
@@ -68,14 +68,13 @@ Still, in such cases do try to answer the questions above. Indicate in a footnot
 
 When you forget to specify what you expected, in some cases, it may be unclear why the result you do get is perceived as incorrect.
 
-
 ### The bug has not been reported yet in the bug tracker?
 A problem may have already been found by someone else and be listed in the [Bugtracker](https://github.com/psi-plus/main/issues). You should try the **[search](https://github.com/psi-plus/main/issues?q=)** page first to prevent creating a duplicate report. If you find the information in an existing report is incomplete, please add your comments to the existing report.
 
 ### Adding a report in the bugtracker
 * When naming the report, make sure the headline is short but meaningful.
 * Fill in all fields of the report.
-* Specify the name and version of your operating system. With Psi+ you should also specify the version of Qt and the presence/absence of `WebKit`. For Linux, you must specify DE (KDE, Gnome) and the theme of the desktop.
+* Specify the name and version of your operating system. With Psi+ you should also specify the version of Qt and the presence/absence of WebKit. For Linux, you must specify DE (KDE, Gnome) and the theme of the desktop.
 
 We **REALLY** appreciate beta testers that make bug reports that are **GOOD**! These testers save our time, save developers' time and improve the quality of the program. Much thanks to them!
 
