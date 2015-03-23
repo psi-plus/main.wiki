@@ -1,46 +1,58 @@
-# Psi+ Wiki Main Page (ru+en)
-
 # Основная страница Wiki / Wiki Main Page
 
 Здесь представлен краткий экскурс по имеющимся страницам Psi+ Wiki. **[Подробнее...](http://psi-plus.com/wiki/ru:main)**
 
 Here is a brief digression on the existing Psi+ Wiki pages. **[More information...](http://psi-plus.com/wiki/en:main)**
 
+
 ## Часто задаваемые вопросы по Psi+ / Psi+ FAQ
 
 ![](http://psi-dev.googlecode.com/svn/wiki/images/faq.png) Наиболее часто задаваемые вопросы и ответы на них можно найти **[здесь](http://psi-plus.com/wiki/ru:faq)**.
 
-![](http://psi-dev.googlecode.com/svn/wiki/images/faq.png) The most frequently asked questions and their answers can be found **[here](http://psi-plus.com/wiki/en:faq)*.
+![](http://psi-dev.googlecode.com/svn/wiki/images/faq.png) The most frequently asked questions and their answers can be found **[here](http://psi-plus.com/wiki/en:faq)**.
 
 
 ## Форум Psi+ / Psi+ Forum
 
 Для обсуждения различных аспектов работы Psi+ и прочих вопросов, связанных с проектом, существует [форум Psi+](http://forum.psi-plus.com/). [Правила регистрации](http://forum.psi-plus.com/viewtopic.php?f=1&t=548).
 
-The [http://forum.psi-plus.com/ Psi+ Forum] for discussion of various aspects of Psi+ and other related issues to the Project (about [http://forum.psi-plus.com/viewtopic.php?f=1&t=548 registration]). 
+The [Psi+ Forum](http://forum.psi-plus.com/) for discussion of various aspects of Psi+ and other related issues to the Project. [Registration rules](http://forum.psi-plus.com/viewtopic.php?f=1&t=548). 
 
 
-== Основная страница закачек / Psi+ Downloads Main Page ==
+## Основная страница закачек / Psi+ Downloads Main Page
 
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-pack.png *[http://psi-plus.com/wiki/downloads#%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B_psi Дистрибутивы Psi+ под различные операционные системы / Psi+ packages for some OSs]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-pack.png *[http://psi-plus.com/wiki/downloads#%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B_%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2_psi Дистрибутивы плагинов Psi+ / Psi+ Plugins packages]* ||
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-pack.png) **[Дистрибутивы Psi+ под различные операционные системы / Psi+ packages for some OSs](http://psi-plus.com/wiki/downloads#%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B_psi)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-pack.png) **[Дистрибутивы плагинов Psi+ / Psi+ Plugins packages](http://psi-plus.com/wiki/downloads#%D0%B4%D0%B8%D1%81%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82%D0%B8%D0%B2%D1%8B_%D0%BF%D0%BB%D0%B0%D0%B3%D0%B8%D0%BD%D0%BE%D0%B2_psi)**
 
 
-== Сборка Psi+ под некоторые операционные системы / Psi+ building under some operating systems ==
+## Сборка Psi+ под некоторые операционные системы / Psi+ building under some operating systems
 
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png Windows (*[http://psi-plus.com/wiki/mingw32 MinGW]*) ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_mac_icon.png *[http://psi-plus.com/wiki/mac_osx Mac OS X]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_linux_icon.png *[http://psi-plus.com/wiki/linux Linux General]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_altlinux_icon.png *[http://psi-plus.com/wiki/alt_linux AltLinux]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_archlinux_icon.png *[http://psi-plus.com/wiki/arch_linux ArchLinux]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_debian_icon.png *[http://psi-plus.com/wiki/debian Debian/Ubuntu]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_fedora_icon.png *[http://psi-plus.com/wiki/fedora Fedora Project]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_freebsd_icon.png *[http://psi-plus.com/wiki/freebsd FreeBSD]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_gentoo_icon.png *[http://psi-plus.com/wiki/gentoo Gentoo Linux]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_mandriva_icon.png *[http://psi-plus.com/mandriva Mandriva Linux]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_opensuse_icon.png *[http://psi-plus.com/wiki/opensuse openSUSE]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_slackware_icon.png *[http://psi-plus.com/wiki/slackware Slackware Linux]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_meego_icon.png *[http://psi-plus.com/wiki/meego Meego]* ||
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png) **[Windows (MinGW)](http://psi-plus.com/wiki/mingw32)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_mac_icon.png) **[Mac OS X](http://psi-plus.com/wiki/mac_osx)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_linux_icon.png) **[Linux General](http://psi-plus.com/wiki/linux)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_altlinux_icon.png) **[AltLinux](http://psi-plus.com/wiki/alt_linux)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_archlinux_icon.png) **[ArchLinux](http://psi-plus.com/wiki/arch_linux)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_debian_icon.png) **[Debian/Ubuntu](http://psi-plus.com/wiki/debian)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_fedora_icon.png) **[Fedora Project](http://psi-plus.com/wiki/fedora)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_freebsd_icon.png) **[FreeBSD](http://psi-plus.com/wiki/freebsd)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_gentoo_icon.png) **[Gentoo Linux](http://psi-plus.com/wiki/gentoo)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_mandriva_icon.png) **[Mandriva Linux](http://psi-plus.com/mandriva)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_opensuse_icon.png) **[openSUSE](http://psi-plus.com/wiki/opensuse)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_slackware_icon.png) **[Slackware Linux](http://psi-plus.com/wiki/slackware)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_meego_icon.png) **[Meego](http://psi-plus.com/wiki/meego)**
 
 
 == Настройка Psi+ / Configuring Psi+ ==
