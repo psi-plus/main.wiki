@@ -1,22 +1,21 @@
-#summary Psi+ Wiki Main Page (ru+en)
+# Psi+ Wiki Main Page (ru+en)
 
-= Основная страница Wiki / Wiki Main Page =
+# Основная страница Wiki / Wiki Main Page
 
-Здесь представлен краткий экскурс по имеющимся страницам Psi+ Wiki. *[http://psi-plus.com/wiki/ru:main Подробнее...]*
+Здесь представлен краткий экскурс по имеющимся страницам Psi+ Wiki. **[Подробнее...](http://psi-plus.com/wiki/ru:main)**
 
-Here is a brief digression on the existing Psi+ Wiki pages. *[http://psi-plus.com/wiki/en:main More information...]*
+Here is a brief digression on the existing Psi+ Wiki pages. **[More information...](http://psi-plus.com/wiki/en:main)**
+
+## Часто задаваемые вопросы по Psi+ / Psi+ FAQ
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/faq.png) Наиболее часто задаваемые вопросы и ответы на них можно найти **[здесь](http://psi-plus.com/wiki/ru:faq)**.
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/faq.png) The most frequently asked questions and their answers can be found **[here](http://psi-plus.com/wiki/en:faq)*.
 
 
-== Часто задаваемые вопросы по Psi+ / Psi+ FAQ ==
+## Форум Psi+ / Psi+ Forum
 
-http://psi-dev.googlecode.com/svn/wiki/images/faq.png Наиболее часто задаваемые вопросы и ответы на них можно найти *[http://psi-plus.com/wiki/ru:faq здесь]*.
-
-http://psi-dev.googlecode.com/svn/wiki/images/faq.png The most frequently asked questions and their answers can be found *[http://psi-plus.com/wiki/en:faq here]*.
-
-
-== Форум Psi+ / Psi+ Forum ==
-
-Для обсуждения различных аспектов работы Psi+ и прочих вопросов, связанных с проектом, запущен [http://forum.psi-plus.com/ форум Psi+] ([http://forum.psi-plus.com/viewtopic.php?f=1&t=548 правила регистрации]).
+Для обсуждения различных аспектов работы Psi+ и прочих вопросов, связанных с проектом, существует [форум Psi+](http://forum.psi-plus.com/). [Правила регистрации](http://forum.psi-plus.com/viewtopic.php?f=1&t=548).
 
 The [http://forum.psi-plus.com/ Psi+ Forum] for discussion of various aspects of Psi+ and other related issues to the Project (about [http://forum.psi-plus.com/viewtopic.php?f=1&t=548 registration]). 
 
