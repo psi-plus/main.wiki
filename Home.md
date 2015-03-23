@@ -55,28 +55,33 @@ The [Psi+ Forum](http://forum.psi-plus.com/) for discussion of various aspects o
 ![](http://psi-dev.googlecode.com/svn/wiki/images/os_meego_icon.png) **[Meego](http://psi-plus.com/wiki/meego)**
 
 
-== Настройка Psi+ / Configuring Psi+ ==
+## Настройка Psi+ / Configuring Psi+
 
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-appearance.png [http://psi-plus.com/wiki/styles Qt Styles] || Настройка стилей в Qt (цвета/шрифты/оформление окон) ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-appearance.png [http://psi-plus.com/wiki/skins_css CSS for Psi+] || Настройка CSS-стилей в Psi+ (цвета/шрифты/оформление окон) ||
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-appearance.png) [Настройка стилей в Qt (цвета/шрифты/оформление окон) / Qt Styles](http://psi-plus.com/wiki/styles)
 
-
-== Дополнительная информация по проекту / Additional information about Psi+ Project ==
-
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-groupchat.png *[http://psi-plus.com/wiki/conference_rules Conference Rules]* || *Правила поведения в конференции psi-dev@conference.jabber.ru* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-pack.png [http://psi-plus.com/wiki/rpm_build_howto RPM Build HOWTO] || Инструкция по созданию RPM пакета ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/icon_infobox.png [http://psi-plus.com/wiki/packagement_rules Packagement Rules] || Правила по именованию создаваемых пакетов/дистрибутивов для [http://code.google.com/p/psi-dev/wiki/downloads?tm=2 downloads] ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-patches.png *[http://psi-plus.com/wiki/patches Psi+ Patches]* || Описание патчей Psi+ ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-call.png *[http://psi-plus.com/wiki/av_calls Psimedia]* || Аудио и видео вызовы (псимедиа) ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-call.png [http://psi-plus.com/wiki/psimedia_mingw32 Psimedia+ on MS Windows] || Инструкция по патчингу и сборке Psimedia+ ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/psi-plugins.png *[http://psi-plus.com/wiki/plugins Psi+ Plugins]* || Плагины Psi+ ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/icon_news_new.png *[http://psi-plus.com/wiki/webkit WebKit]* || Вэбкит-версия Psi+ ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/icon_stop.png [http://psi-plus.com/wiki/build_errors Psi+ Build Errors] || Ошибки при сборке проекта Psi+ ||
-
-http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png Посмотреть *[http://psi-plus.com/wiki/ru:main?do=index ПОЛНЫЙ СПИСОК]* страниц Wiki, доступных для изучения*.
-
-http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png View the *[http://psi-plus.com/wiki/en:main?do=index FULL LIST]* of Wiki pages, available for study*.
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-appearance.png) [Настройка CSS-стилей в Psi, (цвета/шрифты/оформление окон) / CSS for Psi+](http://psi-plus.com/wiki/skins_css)
 
 
+## Дополнительная информация по проекту / Additional information about Psi+ Project
 
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-groupchat.png) **[Правила поведения в конференции psi-dev@conference.jabber.ru / Conference Rules](http://psi-plus.com/wiki/conference_rules)**
 
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-pack.png) [Инструкция по созданию RPM пакета / RPM Build HOWTO](http://psi-plus.com/wiki/rpm_build_howto)
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/icon_infobox.png) [Packagement Rules / Правила по именованию создаваемых пакетов/дистрибутивов](http://psi-plus.com/wiki/packagement_rules) для [Downloads](https://github.com/psi-plus/main/wiki/Downloads)
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-patches.png) **[Описание патчей Psi+ / Psi+ Patches](http://psi-plus.com/wiki/patches)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-call.png) **[Аудио и видео вызовы (псимедиа) / Psimedia](http://psi-plus.com/wiki/av_calls)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-call.png) [Инструкция по патчингу и сборке Psimedia+ под Windows / Psimedia+ on Windows](http://psi-plus.com/wiki/psimedia_mingw32)
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-plugins.png) **[Плагины Psi+ / Psi+ Plugins](http://psi-plus.com/wiki/plugins)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/icon_news_new.png) **[Вэбкит-версия Psi+ / Psi+ WebKit](http://psi-plus.com/wiki/webkit)**
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/icon_stop.png) [Ошибки при сборке проекта Psi+ / Psi+ Build Errors](http://psi-plus.com/wiki/build_errors)
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png) Посмотреть **[ПОЛНЫЙ СПИСОК](http://psi-plus.com/wiki/ru:main?do=index)** страниц Wiki, доступных для изучения.
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png) View the **[FULL LIST](http://psi-plus.com/wiki/en:main?do=index)** of available Wiki pages.
