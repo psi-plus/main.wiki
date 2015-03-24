@@ -64,24 +64,44 @@ The [Psi+ Forum](http://forum.psi-plus.com/) for discussion of various aspects o
 
 ## Дополнительная информация по проекту / Additional information about Psi+ Project
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-groupchat.png) **[Правила поведения в конференции psi-dev@conference.jabber.ru / Conference Rules](http://psi-plus.com/wiki/conference_rules)**
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-groupchat.png) **[Правила поведения в конференции psi-dev@conference.jabber.ru / Conference Rules](http://psi-plus.com/wiki/conference_rules)**
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-pack.png) [Инструкция по созданию RPM пакета / RPM Build HOWTO](http://psi-plus.com/wiki/rpm_build_howto)
+***
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/icon_infobox.png) [Packagement Rules / Правила по именованию создаваемых пакетов/дистрибутивов](http://psi-plus.com/wiki/packagement_rules) для [Downloads](https://github.com/psi-plus/main/wiki/Downloads)
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-pack.png) [Инструкция по созданию RPM пакета / RPM Build HOWTO](http://psi-plus.com/wiki/rpm_build_howto)
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-patches.png) **[Описание патчей Psi+ / Psi+ Patches](http://psi-plus.com/wiki/patches)**
+***
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-call.png) **[Аудио и видео вызовы (псимедиа) / Psimedia](http://psi-plus.com/wiki/av_calls)**
+![](http://psi-dev.googlecode.com/svn/wiki/images/icon_infobox.png) [Packagement Rules / Правила по именованию создаваемых пакетов/дистрибутивов](http://psi-plus.com/wiki/packagement_rules) для [Downloads](https://github.com/psi-plus/main/wiki/Downloads)
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-call.png) [Инструкция по патчингу и сборке Psimedia+ под Windows / Psimedia+ on Windows](http://psi-plus.com/wiki/psimedia_mingw32)
+***
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-plugins.png) **[Плагины Psi+ / Psi+ Plugins](http://psi-plus.com/wiki/plugins)**
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-patches.png) **[Описание патчей Psi+ / Psi+ Patches](http://psi-plus.com/wiki/patches)**
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/icon_news_new.png) **[Вэбкит-версия Psi+ / Psi+ WebKit](http://psi-plus.com/wiki/webkit)**
+***
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/icon_stop.png) [Ошибки при сборке проекта Psi+ / Psi+ Build Errors](http://psi-plus.com/wiki/build_errors)
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-call.png) **[Аудио и видео вызовы (псимедиа) / Psimedia](http://psi-plus.com/wiki/av_calls)**
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png) Посмотреть **[ПОЛНЫЙ СПИСОК](http://psi-plus.com/wiki/ru:main?do=index)** страниц Wiki, доступных для изучения.
+***
 
-* ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png) View the **[FULL LIST](http://psi-plus.com/wiki/en:main?do=index)** of available Wiki pages.
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-call.png) [Инструкция по патчингу и сборке Psimedia+ под Windows / Psimedia+ on Windows](http://psi-plus.com/wiki/psimedia_mingw32)
+
+***
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-plugins.png) **[Плагины Psi+ / Psi+ Plugins](http://psi-plus.com/wiki/plugins)**
+
+***
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/icon_news_new.png) **[Вэбкит-версия Psi+ / Psi+ WebKit](http://psi-plus.com/wiki/webkit)**
+
+***
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/icon_stop.png) [Ошибки при сборке проекта Psi+ / Psi+ Build Errors](http://psi-plus.com/wiki/build_errors)
+
+***
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png) Посмотреть **[ПОЛНЫЙ СПИСОК](http://psi-plus.com/wiki/ru:main?do=index)** страниц Wiki, доступных для изучения.
+
+***
+
+![](http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png) View the **[FULL LIST](http://psi-plus.com/wiki/en:main?do=index)** of available Wiki pages.
