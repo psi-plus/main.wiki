@@ -102,6 +102,4 @@ The [Psi+ Forum](http://forum.psi-plus.com/) for discussion of various aspects o
 
 ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png) Посмотреть **[ПОЛНЫЙ СПИСОК](http://psi-plus.com/wiki/ru:main?do=index)** страниц Wiki, доступных для изучения.
 
-***
-
 ![](http://psi-dev.googlecode.com/svn/wiki/images/psi-browse.png) View the **[FULL LIST](http://psi-plus.com/wiki/en:main?do=index)** of available Wiki pages.
