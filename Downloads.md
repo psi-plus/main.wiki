@@ -1,20 +1,19 @@
-#summary Psi+ Downloads Main Page (ru+en)
+# Дистрибутивы Psi+ под различные операционные системы / Psi+ packages for several OS's
 
+Предварительно рекомендуется ознакомиться с часто задаваемыми вопросами и ответами на них — **[FAQ](http://psi-plus.com/wiki/ru:faq)**.
 
-= Дистрибутивы Psi+ под различные операционные системы / Psi+ packages for several OS's =
+Before downloading we are strongly recommend that you read the frequently asked questions — **[FAQ](http://psi-plus.com/wiki/en:faq)**.
 
-Предварительно рекомендуется ознакомиться с часто задаваемыми вопросами и ответами на них - *[http://psi-plus.com/wiki/ru:faq FAQ]*.
+## MS Windows (x86/x64)
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png) **[Установщик (РЕКОМЕНДУЕТСЯ) / Installer (RECOMMENDED)](http://sourceforge.net/projects/psiplus/files/MS-Windows/Installers/0.16/)**
 
-Before downloading you are encouraged to read the frequently asked questions and answers - *[http://psi-plus.com/wiki/en:faq FAQ]*.
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png) [Классическая ночная сборка (только psi-plus.exe) / Classic Nightly Build (psi-plus.exe only)](http://sourceforge.net/projects/psiplus/files/MS-Windows/Nightly-Builds/)
 
-== MS Windows (x86/x64) ==
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png *[http://sourceforge.net/projects/psiplus/files/MS-Windows/Installers/0.16/ Установщик (РЕКОМЕНДУЕТСЯ) / Installer (RECOMMENDED)]* ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png [http://sourceforge.net/projects/psiplus/files/MS-Windows/Nightly-Builds/ Классическая ночная сборка (только psi-plus.exe) / Classic Nightly Build (psi-plus.exe only)] ||
-|| http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png [http://sourceforge.net/projects/psiplus/files/MS-Windows/Nightly-Builds/ Ночная сборка с поддержкой WebKit (только psi-plus.exe) / WebKit Nightly Build (psi-plus.exe only)] ||
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png) [Ночная сборка с поддержкой WebKit (только psi-plus.exe) / WebKit Nightly Build (psi-plus.exe only)](http://sourceforge.net/projects/psiplus/files/MS-Windows/Nightly-Builds/)
 
-_*Примечание*_: Для большинства пользователей Windows рекомендуется использовать полный дистрибутив Psi+ в виде инсталлятора (установщика).
+_**Примечание**_: Для большинства пользователей Windows рекомендуется использовать установщик Psi+ (полный дистрибутив в виде инсталлятора).
 
-_*Note*_: For most Windows users it is recommended to download the full Psi+ installer.
+_**Note**_: For most Windows users it is recommended to download the full Psi+ installer.
 
 
 <hr>
