@@ -5,7 +5,7 @@
 Before downloading we are strongly recommend that you read the frequently asked questions — **[FAQ](http://psi-plus.com/wiki/en:faq)**.
 
 ## MS Windows (x86/x64)
-![](http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png) **[Установщик (РЕКОМЕНДУЕТСЯ) / Installer (RECOMMENDED)](http://sourceforge.net/projects/psiplus/files/MS-Windows/Installers/0.16/)**
+![](http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png) **[Установщик (РЕКОМЕНДУЕТСЯ) / Installer (RECOMMENDED)](https://linkify.me/m7yDPKU)**
 
 ![](http://psi-dev.googlecode.com/svn/wiki/images/os_windows_icon.png) [Классическая ночная сборка (только psi-plus.exe) / Classic Nightly Build (psi-plus.exe only)](http://sourceforge.net/projects/psiplus/files/MS-Windows/Nightly-Builds/)
 
